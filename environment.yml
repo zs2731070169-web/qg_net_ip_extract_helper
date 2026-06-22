@@ -1,0 +1,9 @@
+# Conda 环境定义
+# 创建环境（首次）：conda env create -f environment.yml
+# 激活环境（每次新开终端）：conda activate extract-ip-helper
+# 更新环境（修改本文件后）：conda env update -f environment.yml --prune
+name: extract-ip-helper
+channels:
+  - defaults
+dependencies:
+  - python=3.13

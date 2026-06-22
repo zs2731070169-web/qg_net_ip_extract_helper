@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# 本地敏感配置（conda 环境位于用户主目录，无需在此忽略）
+/.env
+
+# 生成的 IP 文件（短效代理、过期失效，不提交）
+/ip_list/
+
+# IDE 配置（PyCharm 等个人配置，不提交）
+/.idea/
