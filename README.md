@@ -1,4 +1,4 @@
-# qg-net-extract-ip-helper
+# qg-net-ip-extract-helper
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
